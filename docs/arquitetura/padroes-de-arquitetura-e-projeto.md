@@ -16,7 +16,7 @@ Os padrões que o Centavo usa, onde aparecem e por quê, e os que ficam de fora.
 **Já em uso ou previstos:**
 | Padrão | No Centavo |
 |---|---|
-| **Injeção de dependência** | O contêiner do AdonisJS cria os services e entrega as dependências (regra 12 do `CLAUDE.md`) |
+| **Injeção de dependência** | O contêiner do AdonisJS cria os services e entrega as dependências (regra 12 do `AGENTS.md`) |
 | **Singleton, pelo contêiner** | Um cliente da Pluggy e uma conexão com o Redis por processo, registrados no contêiner. Nunca escrito à mão |
 | **Adapter** | O adaptador da Pluggy, que traduz a resposta dela para os tipos do domínio |
 | **Active Record** | Os models do Lucid, que salvam e carregam a si mesmos |

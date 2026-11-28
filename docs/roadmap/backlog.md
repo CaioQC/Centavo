@@ -12,11 +12,11 @@ Lista única de tarefas soltas do projeto, fora das fases do [roadmap](roadmap.m
   - [ ] ESLint: `parseFloat` e `.toFixed(` só na formatação do `core` e no adaptador da Pluggy; `getMonth`, `getDate`, `getFullYear`, `getDay` e `toISOString().slice(...)` só no módulo de datas do `core`.
   - [ ] ESLint: `@typescript-eslint/no-explicit-any` e `@typescript-eslint/ban-ts-comment`.
   - [ ] No `core`, um tipo `Cents` com *brand*, para a mistura de centavos com número solto virar erro de tipo.
-- [ ] **Permissões do Claude Code:** acrescentar ao `deny` do `.claude/settings.json` a pasta dos backups, quando ela for definida. O padrão `.env.*` também bloqueia a leitura do `.env.example`; se o Claude precisar editá-lo, trocar por padrões mais específicos (ex.: `.env.production`).
+- [ ] **Permissões dos agentes:** acrescentar a pasta dos backups, quando ela for definida, às regras de negação do agente no PC ([uso de IA no desenvolvimento](../arquitetura/uso-de-ia-no-desenvolvimento.md)). O padrão `.env.*` também bloqueia a leitura do `.env.example`; se um agente precisar editá-lo, trocar por padrões mais específicos (ex.: `.env.production`).
 - [ ] **Agentes:** ajustar o prompt do `revisor-de-regras` nos primeiros PRs com código. Depois dos primeiros PRs com código no `core`, decidir se o `testador-do-core` fica ou se o revisor basta; se sair, a lista de casos de borda dele vai para a nota de [testes](../arquitetura/testes.md).
 
 ## Na Fase 2
-- [ ] Criar o `testador-da-api` (Japa, Sonnet), quando existirem o *fake* da Pluggy, as fixtures anonimizadas e o teste golden da [reconciliação](../fluxos/reconciliacao.md), se o `testador-do-core` tiver se pagado. Roda só no PC, porque precisa de Docker.
+- [ ] Criar o `testador-da-api` (Japa), quando existirem o *fake* da Pluggy, as fixtures anonimizadas e o teste golden da [reconciliação](../fluxos/reconciliacao.md), se o `testador-do-core` tiver se pagado. Roda só no PC, porque precisa de Docker.
 - [ ] Quando as migrations existirem, o [modelo de dados](../dominio/modelo-de-dados.md) passa a guardar só o porquê e as invariantes de cada tabela, sem a lista de colunas.
 
 ## No fim da Fase 2 (antes da primeira release)
@@ -26,7 +26,7 @@ Lista única de tarefas soltas do projeto, fora das fases do [roadmap](roadmap.m
 ## Quando acontecer
 Tarefas sem fase, presas a um gatilho.
 - [ ] **Gatilho: um procedimento se repete pela terceira vez.** Avaliar uma skill para ele. Candidatas: `nova-migration` e `teste-de-regressao`.
-- [ ] **Gatilho: uma pasta (`apps/api`, `apps/web` ou `packages/core`) passa a ter regras só dela.** Criar o `CLAUDE.md` da pasta e mover para lá essas regras, deixando no da raiz só o que vale para tudo.
+- [ ] **Gatilho: uma pasta (`apps/api`, `apps/web` ou `packages/core`) passa a ter regras só dela.** Criar o `AGENTS.md` da pasta e mover para lá essas regras, deixando no da raiz só o que vale para tudo.
 
 ## Documentação
 - [ ] **Diagramas em Mermaid**, feitos uma vez, quando o que descrevem existir:

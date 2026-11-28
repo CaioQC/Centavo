@@ -26,7 +26,7 @@ Cada lugar responde a uma pergunta, e nada é duplicado.
 | `chore/` | manutenção: dependências, configuração |
 | `ci/` | pipeline da CI |
 
-- **Branches `claude/...`:** só existem nas sessões do Claude Code na nuvem, que recebem esse nome fixo e não seguem o formato ([uso de IA no desenvolvimento](uso-de-ia-no-desenvolvimento.md)).
+- **Branches na nuvem:** nas sessões assíncronas na nuvem, o nome da branch pode ser gerado pela ferramenta ([uso de IA no desenvolvimento](uso-de-ia-no-desenvolvimento.md)).
 
 ## Commits e títulos de PR
 - **Formato** ([Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/)): `tipo(escopo): descrição`, em português.
@@ -52,5 +52,5 @@ Também passam pela verificação do título ([ambientes, branches e releases](a
 - **Squash:** a mensagem do commit é o título e a descrição do PR, não a lista de commits da branch.
 - **Branch apagada automaticamente** depois do merge.
 
-## Contribuições do Claude
-- Branches `claude/...`, PRs em rascunho com a label `claude`, revisão e co-autoria: ver [uso de IA no desenvolvimento](uso-de-ia-no-desenvolvimento.md).
+## Contribuições de agentes
+- Sessões na nuvem, revisão e co-autoria: ver [uso de IA no desenvolvimento](uso-de-ia-no-desenvolvimento.md).
