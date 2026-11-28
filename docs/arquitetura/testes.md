@@ -8,7 +8,7 @@ Stack enxuta: só três ferramentas (Vitest, Japa e Docker Compose), concentrada
 - **`apps/web`:** sem teste automatizado no começo. Toda regra que importa mora no `core`; o `web` só mostra dados e é testado à mão.
 - **CI:** lint, typecheck e testes em todo push. **CI verde é obrigatória** para o merge na `develop` e na `main`.
 - **Segredos:** *push protection* de segredos do GitHub ligado no repositório.
-- **Onde rodam:** os testes do `core` rodam em qualquer lugar; os da `api` precisam de Docker, então rodam no PC e na CI (nas sessões do Claude Code na nuvem o Docker não está ativo).
+- **Onde rodam:** os testes do `core` rodam em qualquer lugar; os da `api` precisam de Docker, então rodam no PC e na CI (nas sessões na nuvem o Docker não fica ativo por padrão).
 
 ## Cenários obrigatórios
 - reentrega do mesmo webhook não duplica nada ([ADR 02](../adr/adr-02-idempotencia-e-ciclo-de-vida.md));

@@ -6,7 +6,7 @@ Como o código sai da máquina de desenvolvimento e chega ao Centavo do dia a di
 | Branch | Papel |
 |---|---|
 | `main` | Produção: a versão que roda o Centavo do dia a dia. Só recebe PR. |
-| `develop` | Integração e **branch padrão** do GitHub. As sessões do Claude Code na nuvem partem dela. Só recebe PR. |
+| `develop` | Integração e **branch padrão** do GitHub. As sessões na nuvem partem dela. Só recebe PR. |
 | branches de trabalho | Criadas a partir da `develop`, uma por entrega. Nas sessões na nuvem, é a branch da sessão. |
 
 ## Fluxo
