@@ -15,10 +15,14 @@ tmp/
 # Dados reais da Pluggy (JSON bruto com dados bancários) — nunca versionar
 **/fixtures/pluggy-raw/
 
-# Obsidian: estado da janela e cache (a configuração em app.json é versionada)
-docs/.obsidian/workspace.json
-docs/.obsidian/workspace-mobile.json
-docs/.obsidian/cache
+# Obsidian: ignora estado de janela, grafo, cache e plugins da comunidade; versiona configurações e preferências
+docs/.obsidian/*
+!docs/.obsidian/app.json
+!docs/.obsidian/templates.json
+!docs/.obsidian/appearance.json
+!docs/.obsidian/core-plugins.json
+!docs/.obsidian/hotkeys.json
+!docs/.obsidian/bookmarks.json
 docs/.trash/
 
 # Claude Code: preferências locais de cada máquina (agentes e .claude/settings.json são versionados)
